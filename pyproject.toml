@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "insurechain"
+version = "0.1.0"
+description = "Acelerador de Sinistros Inteligente com PySpark e Delta Lake"
+authors = ["SamuelMauli <samuel.mauli@gmail.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pyspark = "3.5.1"
+jupyterlab = "*"
+delta-spark = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
